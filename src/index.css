@@ -1,0 +1,31 @@
+@import "tailwindcss";
+@plugin "daisyui";
+body {
+  background-color: #f5f5f5;
+}
+
+.ticket-btn {
+  border-radius: 8px;
+  background: linear-gradient(
+    125.07deg,
+    rgba(99, 46, 227, 1),
+    rgba(159, 98, 242, 1) 100%
+  );
+}
+
+.progressBg {
+  border-radius: 8px;
+  background: linear-gradient(
+    125.07deg,
+    rgba(99, 46, 227, 1),
+    rgba(159, 98, 242, 1) 100%
+  );
+}
+.resolvedBg {
+  border-radius: 8px;
+  background: linear-gradient(
+    90deg,
+    rgba(84, 207, 103.68001556396484, 1),
+    rgba(0, 130, 122.20001220703125, 1) 100%
+  );
+}
